@@ -26,7 +26,7 @@
 - **UI y estilos:** React-Bootstrap + Bootstrap 5 + CSS3 propio en 3 capas
 - **Iconografía:** `react-icons`
 - **Cliente HTTP (solo Fase II):** Axios (`axios`)
-- **Calidad y gestión:** ESLint + Prettier + Git / GitHub + Jira
+- **Calidad y gestión:** ESLint + Git / GitHub + Jira
 ---
 
 ## Estructura General del Repositorio
@@ -43,7 +43,7 @@ banco-universitario-web/
 │   ├── components/          # common/, institutional/ [Fase I] y banking/ [Fase II]
 │   ├── layouts/             # InstitutionalLayout [Fase I], AuthLayout y BankingLayout [Fase II]
 │   ├── pages/               # Vistas públicas, transición, cascarones y NotFoundPage
-│   ├── features/            # [Fase II] Módulos auth, dashboard, transfers, contacts y profile
+│   ├── features/            # [Fase II] Módulos auth, dashboard, movements, transfers, contacts y profile
 │   ├── context/             # [Fase II] Estado global de sesión JWT
 │   ├── routes/              # AppRouter y guardianes de ruta [Fase II]
 │   ├── services/            # [Fase II] Instancia Axios y diccionario de endpoints
