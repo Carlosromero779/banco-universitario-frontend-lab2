@@ -1,0 +1,71 @@
+/* 
+   Capa 3: Componente común SectionTitle (.bu-section-title)
+   Encabezado <h2> centrado con acento decorativo institucional
+*/
+
+.bu-section-title {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.bu-section-title__heading {
+  position: relative;
+  display: inline-block;
+  margin: 0;
+  padding: 0.35rem 1.25rem;
+  font-family: var(--bu-font-primary);
+  font-size: clamp(1.75rem, 2.5vw + 1rem, 2.5rem);
+  font-weight: var(--bu-font-weight-bold);
+  line-height: 1.2;
+  color: var(--bu-color-cta-dark);
+  isolation: isolate;
+}
+
+/* Forma suave detrás del título inspirada en el prototipo */
+.bu-section-title__heading::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  z-index: -1;
+  width: 3.75rem;
+  height: 3.25rem;
+  transform: translate(-55%, -52%);
+  border-radius: 30% 70% 65% 35% / 35% 40% 60% 65%;
+  background-color: var(--bu-color-secondary-soft);
+}
+
+/* Acento inferior decorativo en turquesa de marca */
+.bu-section-title__accent {
+  display: block;
+  width: 3.5rem;
+  height: 0.25rem;
+  margin-top: 0.5rem;
+  border-radius: var(--bu-radius-pill);
+  background-color: var(--bu-color-secondary);
+}
+
+.bu-section-title__subtitle {
+  max-width: 40rem;
+  margin: 0.875rem 0 0;
+  font-family: var(--bu-font-secondary);
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--bu-color-text-muted);
+}
+
+/* Variante clara para secciones de fondo oscuro (ej. Nosotros #085f63) */
+.bu-section-title--light .bu-section-title__heading {
+  color: var(--bu-color-text-inverse);
+}
+
+.bu-section-title--light .bu-section-title__heading::before {
+  background-color: rgba(255, 255, 255, 0.14);
+}
+
+.bu-section-title--light .bu-section-title__subtitle {
+  color: var(--bu-color-text-inverse);
+}
