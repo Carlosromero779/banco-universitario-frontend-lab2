@@ -1,0 +1,178 @@
+/*
+  Tema Global, Botones Corporativos, Anclas One-Page y Shell Fase II
+*/
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  background-color: var(--bu-color-bg);
+  color: var(--bu-color-text-main);
+  font-family: var(--bu-font-secondary);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--bu-font-primary);
+}
+
+/*
+  Utilidades tipográficas para alternar ambas fuentes de la marca
+*/
+.bu-font-display {
+  font-family: var(--bu-font-primary);
+}
+
+.bu-font-body {
+  font-family: var(--bu-font-secondary);
+}
+
+.bu-tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/*
+  Compensación de anclas One-Page frente al navbar fijo
+*/
+.bu-section {
+  scroll-margin-top: var(--bu-navbar-height);
+}
+
+/*
+  Accesibilidad: anillo de foco visible de alto contraste en controles y botones
+*/
+:focus-visible,
+.btn:focus-visible {
+  outline: 2px solid var(--bu-focus-outline-color);
+  outline-offset: 0.125rem;
+  box-shadow: 0 0 0 0.2rem var(--bu-focus-ring-color);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--bu-color-secondary);
+  box-shadow: 0 0 0 0.25rem var(--bu-focus-ring-color);
+}
+
+/*
+  Tematización de botones Bootstrap y variantes corporativas (.bu-btn-cta, .bu-btn-dark)
+  Uso esperado para variantes propias: class="btn bu-btn-cta" | class="btn bu-btn-dark"
+*/
+.btn-primary,
+.btn-secondary,
+.btn-outline-primary,
+.bu-btn-cta,
+.bu-btn-dark {
+  font-family: var(--bu-font-primary);
+  font-weight: var(--bu-font-weight-semibold);
+  transition:
+    background-color var(--bu-transition-base),
+    border-color var(--bu-transition-base),
+    color var(--bu-transition-base),
+    box-shadow var(--bu-transition-base);
+}
+
+.bu-btn-cta,
+.bu-btn-dark {
+  border-radius: var(--bu-radius-pill);
+  padding: 0.625rem 1.5rem;
+}
+
+.btn-primary {
+  --bs-btn-color: var(--bu-color-text-inverse);
+  --bs-btn-bg: var(--bu-color-primary);
+  --bs-btn-border-color: var(--bu-color-primary);
+  --bs-btn-hover-color: var(--bu-color-text-inverse);
+  --bs-btn-hover-bg: var(--bu-color-primary-dark);
+  --bs-btn-hover-border-color: var(--bu-color-primary-dark);
+  --bs-btn-active-color: var(--bu-color-text-inverse);
+  --bs-btn-active-bg: var(--bu-color-cta-dark);
+  --bs-btn-active-border-color: var(--bu-color-cta-dark);
+  --bs-btn-disabled-color: var(--bu-color-text-inverse);
+  --bs-btn-disabled-bg: var(--bu-color-primary);
+  --bs-btn-disabled-border-color: var(--bu-color-primary);
+  --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
+}
+
+.btn-secondary,
+.bu-btn-cta {
+  --bs-btn-color: var(--bu-color-footer-bg);
+  --bs-btn-bg: var(--bu-color-secondary);
+  --bs-btn-border-color: var(--bu-color-secondary);
+  --bs-btn-hover-color: var(--bu-color-text-inverse);
+  --bs-btn-hover-bg: var(--bu-color-primary);
+  --bs-btn-hover-border-color: var(--bu-color-primary);
+  --bs-btn-active-color: var(--bu-color-text-inverse);
+  --bs-btn-active-bg: var(--bu-color-primary-dark);
+  --bs-btn-active-border-color: var(--bu-color-primary-dark);
+  --bs-btn-disabled-color: var(--bu-color-footer-bg);
+  --bs-btn-disabled-bg: var(--bu-color-secondary);
+  --bs-btn-disabled-border-color: var(--bu-color-secondary);
+  --bs-btn-focus-shadow-rgb: var(--bs-secondary-rgb);
+}
+
+.btn-outline-primary {
+  --bs-btn-color: var(--bu-color-primary);
+  --bs-btn-bg: transparent;
+  --bs-btn-border-color: var(--bu-color-primary);
+  --bs-btn-hover-color: var(--bu-color-text-inverse);
+  --bs-btn-hover-bg: var(--bu-color-primary);
+  --bs-btn-hover-border-color: var(--bu-color-primary);
+  --bs-btn-active-color: var(--bu-color-text-inverse);
+  --bs-btn-active-bg: var(--bu-color-primary-dark);
+  --bs-btn-active-border-color: var(--bu-color-primary-dark);
+  --bs-btn-disabled-color: var(--bu-color-primary);
+  --bs-btn-disabled-bg: transparent;
+  --bs-btn-disabled-border-color: var(--bu-color-primary);
+  --bs-btn-focus-shadow-rgb: var(--bs-primary-rgb);
+}
+
+.bu-btn-dark {
+  --bs-btn-color: var(--bu-color-text-inverse);
+  --bs-btn-bg: var(--bu-color-cta-dark);
+  --bs-btn-border-color: var(--bu-color-cta-dark);
+  --bs-btn-hover-color: var(--bu-color-text-inverse);
+  --bs-btn-hover-bg: var(--bu-color-footer-bg);
+  --bs-btn-hover-border-color: var(--bu-color-footer-bg);
+  --bs-btn-active-color: var(--bu-color-text-inverse);
+  --bs-btn-active-bg: var(--bu-color-footer-bg);
+  --bs-btn-active-border-color: var(--bu-color-footer-bg);
+  --bs-btn-disabled-color: var(--bu-color-text-inverse);
+  --bs-btn-disabled-bg: var(--bu-color-cta-dark);
+  --bs-btn-disabled-border-color: var(--bu-color-cta-dark);
+  --bs-btn-focus-shadow-rgb: var(--bu-color-cta-dark-rgb);
+}
+
+/*
+  Contenedor exclusivo de escritorio para Banca en Línea
+*/
+.bu-banking-desktop-shell {
+  min-width: 62rem;
+  min-height: 100vh;
+  background-color: var(--bu-color-bg-app);
+  overflow-x: auto;
+}
+
+.bu-banking-desktop-shell__content {
+  width: 100%;
+  margin-inline: auto;
+}
+
+@media (min-width: 1920px) {
+  .bu-banking-desktop-shell__content {
+    max-width: var(--bu-shell-max-width);
+  }
+}
